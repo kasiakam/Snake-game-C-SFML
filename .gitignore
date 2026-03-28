@@ -1,0 +1,17 @@
+Debug/
+Release/
+x64/
+x86/
+build/
+cmake-build-*/
+
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.pdb
+*.ilk
+
+Thumbs.db
+.DS_Store
